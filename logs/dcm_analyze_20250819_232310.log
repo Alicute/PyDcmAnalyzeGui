@@ -1,0 +1,15 @@
+2025-08-19 23:23:10 - DcmAnalyze - INFO - 启动16位DICOM图像分析器...
+2025-08-19 23:23:10 - DcmAnalyze - CRITICAL - 应用程序启动失败: type object 'PySide6.QtCore.Qt' has no attribute 'ScrollBarNever'
+Traceback (most recent call last):
+  File "D:\projects\PyDcmAnalyzeGui\main.py", line 128, in main
+    main_window = MainWindow()
+  File "D:\projects\PyDcmAnalyzeGui\src\gui\main_window.py", line 45, in __init__
+    self.init_ui()
+    ~~~~~~~~~~~~^^
+  File "D:\projects\PyDcmAnalyzeGui\src\gui\main_window.py", line 94, in init_ui
+    self.create_image_row()
+    ~~~~~~~~~~~~~~~~~~~~~^^
+  File "D:\projects\PyDcmAnalyzeGui\src\gui\main_window.py", line 164, in create_image_row
+    log_scroll.setHorizontalScrollBarPolicy(Qt.ScrollBarNever)
+                                            ^^^^^^^^^^^^^^^^^
+AttributeError: type object 'PySide6.QtCore.Qt' has no attribute 'ScrollBarNever'

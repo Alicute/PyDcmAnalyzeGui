@@ -1,0 +1,21 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(mkdir:*)",
+      "Bash(uv init --name PyDcmAnalyzeGui --app)",
+      "Bash(uv init --name PyDcmAnalyzeGui --python 3.11)",
+      "Bash(mv:*)",
+      "Bash(uv sync:*)",
+      "Bash(del:*)",
+      "Bash(rm:*)",
+      "Bash(uv venv:*)",
+      "Bash(uv cache clean:*)",
+      "Bash(uv pip install pydicom numpy matplotlib opencv-python SimpleITK scipy pandas --index-url https://pypi.org/simple)",
+      "Bash(uv run python:*)",
+      "Bash(cp:*)"
+    ],
+    "additionalDirectories": [
+      "D:\\projects"
+    ]
+  }
+}
